@@ -1,0 +1,15 @@
+[package]
+name = "sha256-rs"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+base64 = "0.22"
+objc2 = "0.6"
+objc2-foundation = "0.3"
+objc2-metal = "0.3"
+thiserror = "2"
+
+[dev-dependencies]
+rand = "0.9"
+sha2 = "0.10"
